@@ -403,7 +403,8 @@ mod tests {
 
     #[test]
     fn pins_add_then_remove_favourite() {
-        let mut p = PinnedRecipeManager::default();n        assert!(p.add_or_remove_favourite(&["a:b".to_string()]));
+        let mut p = PinnedRecipeManager::default();
+        assert!(p.add_or_remove_favourite(&["a:b".to_string()]));
         assert!(p.has(&["a:b".to_string()]));
         // second call with the same target unpins exactly the matched id
         assert!(p.add_or_remove_favourite(&["a:b".to_string()]));
